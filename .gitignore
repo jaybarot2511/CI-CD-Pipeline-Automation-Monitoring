@@ -1,0 +1,10 @@
+#Environment & secreats
+# .env
+# *.pem
+# *.key
+
+# OS & Editor
+# .DS_Store
+# Thumb.db
+# .vscode/*
+# !.vscode/extensions.json

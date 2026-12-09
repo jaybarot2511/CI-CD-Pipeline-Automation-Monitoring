@@ -1,0 +1,11 @@
+name: CD
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder CD step
+        run: echo "CD placeholder - will update later"
