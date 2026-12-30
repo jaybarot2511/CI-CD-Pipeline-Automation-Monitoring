@@ -6,15 +6,12 @@ HEALTH_URL="http://localhost:${APP_PORT}/health"
 MAX_RETRIES=5
 SLEEP_SECONDS=2
 
-
 echo "[HEALTH] cheking ${HEALTH_URL}...."
 
 for ((i=1; i<=MAX_RETRIES; i++)) do
  RESPONSE=$(curl -s -w "\n%{http_code}" "{$HEALTH_URL}" || true)
  BODY=$(echo "${RESPONSE}" | head -n1)
  STATUS_CODE=$(echo "${RESPONSE}" | tail -n1)
-
-
 
  if [[ "${STATUS_CODE}" == "200" && "${BODY}" == *'"status":"ok"'* ]]; 
 then 
